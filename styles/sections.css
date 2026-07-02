@@ -35,19 +35,25 @@
     figcaption {
       position: absolute;
       bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 1;
 
       display: flex;
       flex-direction: column;
+      align-items: flex-start;  
       gap: 8px;
 
       padding: 24px;
 
-      h2, h3 {
-        margin-top: 0;
+      &:has(.text-lg){
+        padding: 12px;
+      }
+
+      h2 {
+        margin-top: 8px;
       }
     }
   }
+}
+
+.card h3 {
+  font: var(--h3);
 }
